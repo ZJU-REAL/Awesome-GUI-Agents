@@ -510,6 +510,8 @@ Watch and Learn: Learning to Use Computers from Online Videos
 2025-3-27: UI-R1: Enhancing Action Prediction of GUI Agents by Reinforcement Learning
 
 ### [GUI Agents List](#agentlist)
+
+2026-11 System-0 Autonomous Mobile Agents: Sub-Second Execution via Zero-Context-Bloat Recursive Skill Crystallization and Bare-Metal On-Device Compilation (Sol Next v0.1.0-beta, Rust 2024 + Kotlin, Android 10–16) [Github](https://github.com/chongyangzhang92-hub/Sol-Next) [Paper](https://chongyangzhang92-hub.github.io/Sol-Next/paper.html) [Demo](https://github.com/chongyangzhang92-hub/Sol-Next/releases/download/v0.1.0-beta/Sol-Next-v0.1.0-beta-demo.mp4)
 2025-10 MLLM as a UI Judge: Benchmarking Multimodal LLMs for Predicting Human Perception of User Interfaces
 
 2025-10 ReInAgent: A Context-Aware GUI Agent Enabling Human-in-the-Loop Mobile Task Navigation
