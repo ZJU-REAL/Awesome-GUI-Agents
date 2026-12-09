@@ -231,6 +231,8 @@ Mobile GUI Agent Privacy Personalization with Trajectory Induced Preference Opti
 2025-10-13: AUTO-SCALING CONTINUOUS MEMORY FOR GUI AGENT
 
 ### Online RL 
+[WebHarbor: Docking Real Websites for Evolving GUI Agent Environments](https://arxiv.org/abs/2611.03634) [[Code]](https://github.com/aiming-lab/WebHarbor)
+
 MobileRL: Online Agentic Reinforcement Learning for Mobile GUI Agents
 
 EFFICIENT MULTI-TURN RL FOR GUI AGENTS VIA DECOUPLED TRAINING AND ADAPTIVE DATA CURATION
