@@ -514,6 +514,8 @@ Watch and Learn: Learning to Use Computers from Online Videos
 ### [GUI Agents List](#agentlist)
 2026-12 Deixis: Here, There, Nowhere. Small Multilingual Vision-Language Models That Point, Box, Drag, and Refuse
 
+2026-12 Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget [Paper](https://arxiv.org/abs/2612.00985) [Model](https://huggingface.co/manina-ai/Manina-4B-HD-1.0) [Github](https://github.com/Manina-AI/manina)
+
 2025-10 MLLM as a UI Judge: Benchmarking Multimodal LLMs for Predicting Human Perception of User Interfaces
 
 2025-10 ReInAgent: A Context-Aware GUI Agent Enabling Human-in-the-Loop Mobile Task Navigation
