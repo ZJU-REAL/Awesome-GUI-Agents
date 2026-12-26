@@ -409,6 +409,8 @@ Watch and Learn: Learning to Use Computers from Online Videos
 2025-10-01: GUI-KV: EFFICIENT GUI AGENTS VIA KV CACHE WITH SPATIO-TEMPORAL AWARENESS
 
 ### R1-Style GUI Agents
+2026-9-02: [Tail-Likelihood Reinforcement Learning](https://arxiv.org/abs/2609.02987) [[Code]](https://github.com/Zanette-Labs/TailRL)
+
 2026-6-01: GUI-C2: Coarse-to-Fine GUI Grounding via Difficulty-Aware Reinforcement Learning
 
 2026-5-06: Faithful Mobile GUI Agents with Guided Advantage Estimator
