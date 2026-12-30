@@ -179,6 +179,8 @@ Phi-Ground Tech Report: Advancing Perception in GUI Grounding
 ### Computer-use Agents
 1、ToolCUA: Towards Optimal GUI-Tool Path Orchestration for Computer Use Agents (TongYi)
 
+2、[TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters](https://arxiv.org/abs/2612.44286)
+
 ### Opensource Data 
 1、MolmoWeb: Open Visual Web Agent and Open Data for the Open Web
 
